@@ -8,8 +8,8 @@
 
 ### Key Features
 
-  * [cite_start]**Real-time Monitoring:** View sensor data (Temp, Humidity, Soil, Light) via charts and status cards[cite: 32, 34, 37, 39, 40].
-  * [cite_start]**Device Management:** Register and manage ESP32/ESP8266 devices via a unique ID[cite: 5].
+  * **Real-time Monitoring:** View sensor data (Temp, Humidity, Soil, Light) via charts and status cards.
+  * **Device Management:** Register and manage ESP32/ESP8266 devices via a unique ID.
   * **Administration:** Full admin panel for user role management, global device control (unbind/delete), and log database cleanup.
   * **Security:** User authentication via Login/Email, secure password hashing (bcrypt), and role-based access control (Admin/User).
 
