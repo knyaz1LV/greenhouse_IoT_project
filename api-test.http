@@ -1,0 +1,12 @@
+### Тестування POST /api/send-data (Прийом даних та віддача правил)
+
+POST http://localhost:3000/api/send-data
+Content-Type: application/json
+
+{
+    "deviceId": "GH001",
+    "temp": 22.5,
+    "humidity": 65.1,
+    "light": 750,
+    "soilMoisture": 55.0
+}

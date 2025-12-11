@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Прив'язка Пристрою</title>
+</head>
+<body>
+    <h1>Вітаємо, <%= username %>!</h1>
+    <h2><%= error %></h2>
+    <p>Для роботи з дашбордом вам потрібно прив'язати ваш ESP32.</p>
+
+    <form action="/dashboard/add-device" method="POST">
+        <label for="deviceId">Унікальний ID пристрою (з ESP32):</label>
+        <input type="text" id="deviceId" name="deviceId" required><br><br>
+        <button type="submit">Прив'язати</button>
+    </form>
+    <p><a href="/logout">Вийти</a></p>
+</body>
+</html>
